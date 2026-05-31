@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>FitZone Gym</title>
+    <meta
+      name="description"
+      content="FitZone Gym - professional gym with expert trainers, cardio, nutrition plans, and full support."
+    />
+    <meta
+      name="keywords"
+      content="gym, fitness, bodybuilding, cardio, personal training, nutrition, health"
+    />
+    <meta name="author" content="FitZone Gym" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Loader -->
+
+    <div id="loader">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+
+    <nav>
+      <div class="logo">FitZone</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div
+        class="menu-btn"
+        onclick="toggleMenu()"
+        aria-label="Open navigation menu"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+      <div class="hero-content hidden">
+        <h1>Train Hard <span>Stay Strong</span></h1>
+
+        <p>
+          Professional gym with modern equipment, expert trainers, and powerful
+          fitness programs.
+        </p>
+
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+      <h2 class="title hidden">About Us</h2>
+
+      <div class="about">
+        <img
+          class="hidden"
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop"
+        />
+
+        <div class="about-text hidden">
+          <h2>Best Gym In Your City</h2>
+
+          <p>
+            FitZone Gym helps you achieve your dream body through advanced
+            training programs and expert coaching.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+
+    <section id="programs">
+      <h2 class="title hidden">Programs</h2>
+
+      <div class="programs">
+        <div class="card hidden">
+          <img
+            src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop"
+          />
+
+          <h3>Body Building</h3>
+
+          <p>Professional bodybuilding training.</p>
+        </div>
+
+        <div class="card hidden">
+          <img
+            src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop"
+          />
+
+          <h3>Fitness</h3>
+
+          <p>Daily fitness and healthy lifestyle.</p>
+        </div>
+
+        <div class="card hidden">
+          <img
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop"
+          />
+
+          <h3>Cardio</h3>
+
+          <p>Burn calories with cardio workouts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trainers -->
+
+    <section id="trainers">
+      <h2 class="title hidden">Meet Our Trainers</h2>
+
+      <div class="programs">
+        <div class="card hidden">
+          <img
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80"
+            alt="Trainer Karim"
+          />
+
+          <h3>Karim</h3>
+
+          <p>Certified strength coach with 8 years of experience.</p>
+        </div>
+
+        <div class="card hidden">
+          <img
+            src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=1200&q=80"
+            alt="Trainer Leila"
+          />
+
+          <h3>Leila</h3>
+
+          <p>Expert in functional training and wellness programs.</p>
+        </div>
+
+        <div class="card hidden">
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80"
+            alt="Trainer Omar"
+          />
+
+          <h3>Omar</h3>
+
+          <p>Nutrition specialist and personal training mentor.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+
+    <section id="pricing">
+      <h2 class="title hidden">Pricing Plans</h2>
+
+      <div class="pricing">
+        <div class="price-card hidden">
+          <h2>Basic</h2>
+
+          <h1>$20</h1>
+
+          <p>Gym Access</p>
+          <p>1 Trainer</p>
+          <p>Cardio Area</p>
+
+          <button>Choose Plan</button>
+        </div>
+
+        <div class="price-card hidden">
+          <h2>Premium</h2>
+
+          <h1>$50</h1>
+
+          <p>Full Access</p>
+          <p>Personal Trainer</p>
+          <p>Nutrition Plan</p>
+
+          <button>Choose Plan</button>
+        </div>
+
+        <div class="price-card hidden">
+          <h2>Pro</h2>
+
+          <h1>$80</h1>
+
+          <p>VIP Access</p>
+          <p>Private Coach</p>
+          <p>All Features</p>
+
+          <button>Choose Plan</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+
+    <section>
+      <h2 class="title hidden">Our Statistics</h2>
+
+      <div class="stats">
+        <div class="stat-box hidden">
+          <h1 id="num1">0</h1>
+          <p>Members</p>
+        </div>
+
+        <div class="stat-box hidden">
+          <h1 id="num2">0</h1>
+          <p>Trainers</p>
+        </div>
+
+        <div class="stat-box hidden">
+          <h1 id="num3">0</h1>
+          <p>Programs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+
+    <section>
+      <h2 class="title hidden">Testimonials</h2>
+
+      <div class="testimonials">
+        <div class="testimonial hidden">
+          <p>Amazing gym and professional trainers. Highly recommended!</p>
+
+          <h3>Ahmed</h3>
+        </div>
+
+        <div class="testimonial hidden">
+          <p>Best fitness experience I ever had.</p>
+
+          <h3>Sarah</h3>
+        </div>
+
+        <div class="testimonial hidden">
+          <p>Very clean gym with modern equipment.</p>
+
+          <h3>Michael</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+      <h2 class="title hidden">Contact Us</h2>
+
+      <form class="hidden">
+        <input type="text" placeholder="Your Name" />
+
+        <input type="email" placeholder="Your Email" />
+
+        <textarea rows="6" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+      <h2>FitZone Gym</h2>
+
+      <p>Train today for a stronger tomorrow.</p>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p>© 2026 All Rights Reserved Mozamil Salah</p>
+    </footer>
+
+    <!-- WhatsApp -->
+
+    <a
+      href="https://wa.me/249968295016"
+      class="whatsapp"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp chat"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Top Button -->
+
+    <button id="topBtn">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+  </body>
+</html>
